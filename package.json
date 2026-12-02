@@ -1,14 +1,13 @@
 {
   "name": "mario.dev.br",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "private": true,
+  "description": "Personal linkbio page for Mario Rinaldi (mario.dev.br)",
   "directories": {
     "doc": "docs"
   },
   "scripts": {
-    "start": "http-server docs -c-1 --gzip --brotli",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "http-server docs -c-1 --gzip --brotli"
   },
   "author": "Mario Felipe Rinaldi",
   "license": "ISC",
