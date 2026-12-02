@@ -1,2 +1,3 @@
+# Allow crawling so search engines can read <meta name="robots" content="noindex, nofollow">
 User-agent: *
-Disallow: /
+Allow: /
