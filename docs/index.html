@@ -85,7 +85,6 @@
 }
 
 body,
-input,
 button {
   font-family: Roboto, system-ui, -apple-system, "Segoe UI", "Helvetica Neue",
     Calibri, Arial, sans-serif;
@@ -98,37 +97,17 @@ body {
   background: var(--page-bg);
 }
 
-.container {
-  display: block;
-}
-
 .main {
   min-height: 100vh;
   margin: 0;
-  border-left: none;
   padding: 50px 20px 70px;
-}
-
-.hide {
-  display: none !important;
 }
 
 .inside {
   width: 100%;
-  display: -webkit-box;
-  display: -webkit-flex;
-  display: -ms-flexbox;
   display: flex;
-  -webkit-flex-direction: column;
-  -ms-flex-direction: column;
   flex-direction: column;
-  -webkit-align-items: center;
-  -webkit-box-align: center;
-  -ms-flex-align: center;
   align-items: center;
-  -webkit-box-pack: center;
-  -webkit-justify-content: center;
-  -ms-flex-pack: center;
   justify-content: center;
   max-width: 620px;
   margin: 0 auto;
@@ -143,20 +122,9 @@ body {
 
 .header {
   width: 100%;
-  display: -webkit-box;
-  display: -webkit-flex;
-  display: -ms-flexbox;
   display: flex;
-  -webkit-flex-direction: column;
-  -ms-flex-direction: column;
   flex-direction: column;
-  -webkit-align-items: center;
-  -webkit-box-align: center;
-  -ms-flex-align: center;
   align-items: center;
-  -webkit-box-pack: center;
-  -webkit-justify-content: center;
-  -ms-flex-pack: center;
   justify-content: center;
 }
 
@@ -190,20 +158,9 @@ body {
   width: 100%;
   padding-bottom: .5rem;
   gap: 8px;
-  display: -webkit-box;
-  display: -webkit-flex;
-  display: -ms-flexbox;
   display: flex;
-  -webkit-flex-direction: row;
-  -ms-flex-direction: row;
   flex-direction: row;
-  -webkit-align-items: center;
-  -webkit-box-align: center;
-  -ms-flex-align: center;
   align-items: center;
-  -webkit-box-pack: center;
-  -webkit-justify-content: center;
-  -ms-flex-pack: center;
   justify-content: center;
 }
 
@@ -218,7 +175,6 @@ body {
   position: absolute;
   bottom: calc(100% + 6px);
   left: 50%;
-  -webkit-transform: translateX(-50%);
   transform: translateX(-50%);
   padding: 4px 8px;
   border: var(--chip-border);
@@ -231,7 +187,6 @@ body {
   white-space: nowrap;
   opacity: 0;
   pointer-events: none;
-  -webkit-transition: opacity 0.15s;
   transition: opacity 0.15s;
 }
 
@@ -255,64 +210,32 @@ a:focus-visible {
 }
 
 .social svg {
-  -webkit-transition: opacity 0.2s;
   transition: opacity 0.2s;
-  fill: var(--color-primary);
   color: var(--color-primary);
   filter: drop-shadow(3px 5px 2px rgb(0 0 0 / 0.4));
 }
 
 .links {
   width: 100%;
-  display: -webkit-box;
-  display: -webkit-flex;
-  display: -ms-flexbox;
   display: flex;
-  -webkit-flex-direction: column;
-  -ms-flex-direction: column;
   flex-direction: column;
-  -webkit-align-items: center;
-  -webkit-box-align: center;
-  -ms-flex-align: center;
   align-items: center;
-  -webkit-box-pack: center;
-  -webkit-justify-content: center;
-  -ms-flex-pack: center;
   justify-content: center;
   margin: 20px 0 0;
 }
 
 .links .holder {
   width: 100%;
-  display: -webkit-box;
-  display: -webkit-flex;
-  display: -ms-flexbox;
   display: flex;
-  -webkit-flex-direction: column;
-  -ms-flex-direction: column;
   flex-direction: column;
-  -webkit-align-items: center;
-  -webkit-box-align: center;
-  -ms-flex-align: center;
   align-items: center;
-  -webkit-box-pack: center;
-  -webkit-justify-content: center;
-  -ms-flex-pack: center;
   justify-content: center;
 }
 
 .links .holder a {
-  -webkit-transition: opacity 0.2s;
   transition: opacity 0.2s;
-  -webkit-text-decoration: none;
   text-decoration: none;
-  display: -webkit-inline-box;
-  display: -webkit-inline-flex;
-  display: -ms-inline-flexbox;
   display: inline-flex;
-  -webkit-align-items: center;
-  -webkit-box-align: center;
-  -ms-flex-align: center;
   align-items: center;
   gap: 6px;
   background: var(--chip-bg);
@@ -327,16 +250,11 @@ a:focus-visible {
 }
 
 .links .holder a svg {
-  -webkit-flex: none;
-  -ms-flex: none;
   flex: none;
-  fill: currentColor;
 }
 
 .links .holder a:hover {
   opacity: 0.7;
-  background: var(--chip-bg);
-  color: var(--chip-fg);
 }
 
 .footer {
@@ -353,7 +271,6 @@ a:focus-visible {
 .footer p a {
   color: var(--color-primary-invert);
   font-style: italic;
-  -webkit-transition: box-shadow 0.3s, background-color 0.3s;
   transition: box-shadow 0.3s, background-color 0.3s;
 }
 
